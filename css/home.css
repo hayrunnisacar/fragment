@@ -1,5 +1,5 @@
 /* disque à gauche, texte à droite */
-.accueil {
+.home {
   display: flex;
   align-items: center;
   gap: 40px;
@@ -7,27 +7,32 @@
   overflow: hidden;
 }
 
-.vinyle {
+.vinyl {
   width: 420px;
   flex-shrink: 0;
   margin-left: -110px;
-  animation: tourner 3s cubic-bezier(.2, .7, .3, 1) forwards;
+  animation: turn 3s cubic-bezier(.2, .7, .3, 1) forwards;
 }
 
 /* animation, 3 tours puis arrêt */
-@keyframes tourner {
+@keyframes turn {
   from { transform: rotate(0deg); }
   to   { transform: rotate(1080deg); }
 }
 
+/* pas d'animation si l'utilisateur a demandé de réduire les animations */
+@media (prefers-reduced-motion: reduce) {
+  .vinyl { animation: none; }
+}
+
 /* texte à droite */
-.accueil-texte h1 {
-  color: var(--color-accent, #510614);
+.home-text h1 {
+  color: var(--color-accent);
   font-size: 3rem;
   font-weight: 700;
   margin: 0 0 20px;
 }
 
-.accueil-texte p {
-  color: var(--color-accent, #510614);
+.home-text p {
+  color: var(--color-accent);
 }
