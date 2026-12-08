@@ -1,0 +1,39 @@
+.mentions {
+  padding: 50px 60px;
+}
+
+.mentions h1 {
+  color: var(--color-accent); 
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.mentions h2 {
+  font-family: var(--font-serif);
+  color: var(--color-accent);
+  font-weight: 700;
+  font-size: 1.8rem;
+  text-align: center;
+  margin: 0 0 10px;
+}
+
+.mentions .bloc {
+  background: var(--color-card);
+  border-radius: 6px;
+  padding: 15px 20px;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  font-size: 0.9rem;
+}
+
+.mentions .bloc p {
+  margin: 0;
+}
+
+.mentions .bloc a {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--color-text-main);
+  font-weight: 600;
+}
