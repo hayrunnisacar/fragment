@@ -1,4 +1,3 @@
-/* La zone de contenu */
 .mentions {
   padding: 50px 60px;
 }
@@ -10,7 +9,6 @@
   margin-bottom: 40px;
 }
 
-/* Les sous-titres */
 .mentions h2 {
   font-family: var(--font-serif);
   color: var(--color-accent);
@@ -20,7 +18,6 @@
   margin: 0 0 10px;
 }
 
-/* encadres blancs */
 .mentions .bloc {
   background: var(--color-card);
   border-radius: 6px;
@@ -30,12 +27,10 @@
   font-size: 0.9rem;
 }
 
-/* lignes de texte dans les encadres */
 .mentions .bloc p {
   margin: 0;
 }
 
-/* "Plus d'informations" */
 .mentions .bloc a {
   display: inline-block;
   margin-top: 10px;

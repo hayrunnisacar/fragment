@@ -1,4 +1,3 @@
-/* disque à gauche, texte à droite */
 .home {
   display: flex;
   align-items: center;
@@ -20,12 +19,10 @@
   to   { transform: rotate(1080deg); }
 }
 
-/* pas d'animation si l'utilisateur a demandé de réduire les animations */
 @media (prefers-reduced-motion: reduce) {
   .vinyl { animation: none; }
 }
 
-/* texte à droite */
 .home-text h1 {
   color: var(--color-accent);
   font-size: 3rem;
