@@ -57,3 +57,19 @@ main {
 .footer a {
   color: var(--color-bg-main);
 }
+
+@media (max-width: 700px) {
+  .header,
+  .footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .logo {
+    font-size: 1.25rem;
+  }
+
+  .header nav {
+    gap: 15px;
+  }
+}

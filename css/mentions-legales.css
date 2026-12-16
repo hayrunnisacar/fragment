@@ -37,3 +37,24 @@
   color: var(--color-text-main);
   font-weight: 600;
 }
+
+@media (max-width: 700px) {
+  .mentions {
+    padding: 30px 20px;
+  }
+
+  .mentions h1 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+  }
+
+  .mentions h2 {
+    font-size: 1.4rem;
+  }
+
+  .mentions .bloc {
+    margin-bottom: 30px;
+    overflow-wrap: anywhere;   
+}
+
+}
