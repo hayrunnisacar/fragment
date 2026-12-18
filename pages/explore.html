@@ -4,11 +4,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Explorer - Fragment</title>
+    <title>Fragment — Explorer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/explore.css">
     <script src="../js/explore.js" defer></script>
 </head>
 
 <body>
+  <header>
+    <a href="../index.html" class="logo">fragment.</a>
+      <nav>
+        <a href="../index.html">Accueil</a>
+        <a href="blind-test.html">Blind test</a>
+        <a href="explore.html">Explorer</a>
+      </nav>
+  </header>
+
+  <main>
+    <h1>Trouvez votre rythme.</h1>
+    <p>Explorez de nouveaux artistes et retrouvez vos morceaux préférés.</p>
+
+    <section class="search-filters" aria-label="Recherche et filtres">
+      <form class="search-form">
+        <input type="search" class="search-input" id="search-input" placeholder="Un titre, un artiste, un album..." aria-label="Rechercher un titre, un artiste ou un album">
+        <button type="submit" class="search-btn">Rechercher</button>
+      </form>
+
+      <div class="filters-bar">
+        <div class="types">
+          <button type="button">Tout</button>
+          <button type="button">Rap</button>
+          <button type="button">Pop</button>
+          <button type="button">R&B</button>
+          <button type="button">Rock</button>
+          <button type="button">Jazz</button>
+        </div>
+
+        <div class="sort-filters">
+          <select class="year-filter" id="year-filter" aria-label="Filtrer par année">
+            <option value="">Année</option>
+            <option value="before-2000">Avant 2000</option>
+            <option value="2000-2010">2000-2010</option>
+            <option value="after-2010">2010-Maintenant</option>
+          </select>
+
+          <select class="alphabetical-sort" id="alphabetical-sort" aria-label="Trier par">
+            <option value="">Trier par</option>
+            <option value="title-asc">Titre (A–Z)</option>
+            <option value="title-desc">Titre (Z–A)</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-musics" id="grid-musics" aria-label="Les musiques">
+      <!-- Complété en js -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 fragment.</p>
+    <a href="mentions-legales.html">Mentions légales</a>
+  </footer>
 </body>
 
 </html>
