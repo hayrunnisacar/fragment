@@ -1,15 +1,15 @@
-.mentions {
+.legal-notices {
   padding: 50px 60px;
 }
 
-.mentions h1 {
+.legal-notices h1 {
   color: var(--color-accent); 
   font-weight: 700;
   font-size: 2.5rem;
   margin-bottom: 40px;
 }
 
-.mentions h2 {
+.legal-notices h2 {
   font-family: var(--font-serif);
   color: var(--color-accent);
   font-weight: 700;
@@ -18,7 +18,7 @@
   margin: 0 0 10px;
 }
 
-.mentions .bloc {
+.legal-notices .card {
   background: var(--color-card);
   border-radius: 6px;
   padding: 15px 20px;
@@ -27,11 +27,11 @@
   font-size: 0.9rem;
 }
 
-.mentions .bloc p {
+.legal-notices .card p {
   margin: 0;
 }
 
-.mentions .bloc a {
+.legal-notices .card a {
   display: inline-block;
   margin-top: 10px;
   color: var(--color-text-main);
@@ -39,22 +39,22 @@
 }
 
 @media (max-width: 700px) {
-  .mentions {
+  .legal-notices {
     padding: 30px 20px;
   }
 
-  .mentions h1 {
+  .legal-notices h1 {
     font-size: 2rem;
     margin-bottom: 25px;
   }
 
-  .mentions h2 {
+  .legal-notices h2 {
     font-size: 1.4rem;
   }
 
-  .mentions .bloc {
+  .legal-notices .card {
     margin-bottom: 30px;
     overflow-wrap: anywhere;   
-}
+  }
 
 }
