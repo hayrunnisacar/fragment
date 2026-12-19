@@ -17,6 +17,9 @@
   box-sizing: border-box;
 }
 body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     margin: 0;
     padding: 0;
     font-family: var(--font-sans);
@@ -26,12 +29,14 @@ body {
     line-height: 1.5;
     color: var(--color-text-main);
     background: var(--color-bg-main);
+    font-size: 1.1rem;
 }
-h1{
-    font-family: "Playfair Display", serif;
+h1 {
+    font-family: var(--font-serif);
     font-optical-sizing: auto;
-    font-weight: 400;
+    font-weight: 700;
     font-style: normal;
-    font-size: 2.1rem;
+    font-size: 2.5rem;
+    color: var(--color-accent);
     margin-top: 0;
 }
