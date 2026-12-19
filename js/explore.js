@@ -107,6 +107,16 @@ document.addEventListener("DOMContentLoaded", () => {
     displayMusics(musics);
   }
 
+  // Barre de recherche
+  searchForm.addEventListener("submit", (submitSearch) => {
+    //Rechargement bloqué car un form recharge la page au moment du submit
+    submitSearch.preventDefault();
+
+    const searchWord = searchInput.value;
+
+    loadMusics(searchWord);
+  });
+
   //Afficher les hits au chargement de la page pour ne pas avoir un vide
   loadMusics(queriesByType.tout);
 });
