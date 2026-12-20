@@ -176,18 +176,18 @@ h1 {
     display: none;
 }
 
-@media (max-width: 650px) {
-  main {
-    padding: 24px 20px;
-  }
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+    }
 
-  .box-game {
-    padding: 24px 18px;
-  }
+    .box-game {
+        padding: 18px;
+    }
 
-  .box-genres,
-  .box-propositions,
-  .end-actions {
-    grid-template-columns: 1fr;
-  }
+    .box-genres,
+    .box-propositions,
+    .end-actions {
+        grid-template-columns: 1fr;
+    }
 }
