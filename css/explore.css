@@ -39,7 +39,7 @@ main {
 
 .search-btn:hover {
     opacity: 0.9;
-    transition: opacity 0.2s ease;
+    transition: opacity 0.4s ease;
 }
 
 .filters-bar {
@@ -107,21 +107,39 @@ main {
     align-items: flex-end;
 }
 
+.card-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
 .card-meta p {
     margin: 0;
 }
 
-.card-meta .card-artist {
+.card-artist {
     font-size: 0.90rem;
-    color: var(--color-stroke-main);
-    font-weight: 200;
+    color: var(--color-text-secondary);
     margin-bottom: 8px;
 }
 
-.card-meta .card-genre {
+.card-genre {
     font-size: 0.9rem;
     font-weight: 100;
     color: var(--color-accent);
+}
+
+.card-link{
+    font-size: 0.9rem;
+    font-weight: 100;
+    color: var(--color-text-secondary);
+    text-decoration: none;
+}
+
+.card-link:hover{
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: all 0.4s ease;
 }
 
 .play-btn {
