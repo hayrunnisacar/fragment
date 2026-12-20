@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+  
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fragment — Blind test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/blind-test.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <script src="../js/blind-test.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="../index.html" class="logo">fragment.</a>
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="blind-test.html" aria-current="page">Blind test</a>
+            <a href="explore.html">Explorer</a>
+        </nav>
+    </header>
+    
+    <main>
+    <!-- Ecran n1 -->
+    <section id="screen-1" aria-label="Choix du thème du jeu">
+        <h1>Écouter et deviner</h1>
+        <p>10 extraits musicaux de 30 secondes. Retrouver le bon titre parmi 4 propositions.</p>
+
+        <div class="box-game">
+            <div class="box-genres">
+                <button type="button" class="genre-btn" data-genre="rap francais">Rap français</button>
+                <button type="button" class="genre-btn" data-genre="pop francaise">Pop française</button>
+                <button type="button" class="genre-btn" data-genre="r&b francais">R&B français</button>
+                <button type="button" class="genre-btn" data-genre="rock francais">Rock français</button>
+            </div>
+            <button type="button" id="start-btn" class="start-btn">JOUER</button>
+        </div>
+    </section>
+
+
+    <!-- Ecran n2 -->
+    <section id="screen-2" class="hidden" aria-label="Partie en cours">
+        <div class="box-game">
+            <div class="game-information">
+                <span id="question-counter">Question 1 / 10</span>
+                <span id="score-counter">Score 0 / 10</span>
+            </div>
+
+            <div class="box-audio">
+                <button type="button" id="listen-btn" class="listen-btn">▶ Écouter</button>
+            </div>
+
+            <div id="box-propositions" class="box-propositions">
+                <!-- 4 propositions A, B, C, D générés en JS -->
+            </div>
+
+            <button type="button" id="next-btn" class="next-btn hidden">Suivant</button>
+        </div>
+    </section>
+
+    <!-- Ecran n3 -->
+    <section id="screen-3" class="hidden" aria-label="Fin de partie">
+        <div class="box-game">
+            <p class="end-msg">Partie terminée</p>
+            <h2>Votre score final</h2>
+            <p id="final-score" class="final-score">0/10</p>
+            <p id="final-genre" class="final-genre">Thème : Rap français</p>
+
+            <div class="end-actions">
+                <a href="explore.html" class="explore-btn">Explorer</a>
+                <a href="blind-test.html" class="replay-btn">Rejouer</a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <p>© 2026 fragment.</p>
+        <a href="legal-notices.html">Mentions légales</a>
+    </footer>
+</body>
+</html>
