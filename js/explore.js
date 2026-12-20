@@ -7,11 +7,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const typeButtons = document.querySelectorAll(".types button");
   const gridMusics = document.getElementById("grid-musics");
 
-  const queriesByType = {
+  const queriesByGenre = {
     tout: "hits francais",
     rap: "rap francais",
     pop: "pop francaise",
-    rnb: "rnb francais",
+    "r&b": "rnb francais",
     rock: "rock francais",
     jazz: "jazz francais",
   };
@@ -22,6 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Je stocke les musiques de l'api pour filtrer et trier
   let currentMusics = [];
+
 
   //Appel API
   async function searchMusic(term) {
@@ -40,6 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return [];
     }
   }
+
 
   //Cards display
   function displayMusics(list) {
@@ -64,7 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <div class="card-info">
           <div class="card-meta">
             <p class="card-artist">${music.artistName}</p>
-            <p class="card-type">${music.primaryGenreName}</p>
+            <p class="card-genre">${music.primaryGenreName}</p>
           </div>
           <button type="button" class="play-btn" aria-label="Écouter un extrait de ${music.trackName}">▶</button>
         </div>
@@ -101,11 +103,40 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  //Envoie les données de l'API à displayMusics
-  async function loadMusics(term) {
+
+  // Envoie les données de l'API à displayMusics
+  async function loadMusics(searchWord, genre = "tout") {
+    let term;
+
+    //Barre de recherche vide, filtre selectionne
+    if (searchWord === "") {
+      term = queriesByGenre[genre];
+    //Barre de recherche completé, filtre vide/tout
+    } else if (genre === "tout") {
+      term = searchWord;
+    //Barre de recherche completé et filtre selectionne
+    } else {
+      term = `${searchWord} ${genre}`;
+    }
+
     const musics = await searchMusic(term);
-    displayMusics(musics);
+
+    if (genre === "tout") {
+      displayMusics(musics);
+      return;
+    }
+
+    //Je stocke les musiques filtrées dans un tableau pour trier par la suite
+    const filteredMusics = [];
+    for (const music of musics) {
+      const musicGenre = (music.primaryGenreName).toLowerCase();
+      if (musicGenre.includes(genre)) {
+        filteredMusics.push(music);
+      }
+    }
+    displayMusics(filteredMusics);
   }
+
 
   // Barre de recherche
   searchForm.addEventListener("submit", (submitSearch) => {
@@ -113,10 +144,34 @@ document.addEventListener("DOMContentLoaded", () => {
     submitSearch.preventDefault();
 
     const searchWord = searchInput.value;
+    const activeButton = document.querySelector(".types button.active");
+    let activeGenre = "tout";
 
-    loadMusics(searchWord);
+    if (activeButton) {
+      activeGenre = activeButton.dataset.genre;
+    }
+
+    loadMusics(searchWord, activeGenre);
   });
 
+
+  //Filtre genre
+
+  for (const button of typeButtons) {
+    button.addEventListener("click", () => {
+      for (const btn of typeButtons) {
+        btn.classList.remove("active");
+      }
+      button.classList.add("active");
+
+      const genreSelected = button.dataset.genre;
+      const searchWord = searchInput.value.trim();
+
+      loadMusics(searchWord, genreSelected);
+    });
+  }
+
+
   //Afficher les hits au chargement de la page pour ne pas avoir un vide
-  loadMusics(queriesByType.tout);
+  loadMusics("", "tout");
 });
