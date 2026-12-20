@@ -1,0 +1,193 @@
+main {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 40px;
+}
+
+.box-game {
+    background: var(--color-card);
+    border: 1px solid var(--color-stroke-secondary);
+    border-radius: 12px;
+    margin: 0 auto;
+    max-width: 800px;
+    padding: 40px;
+}
+
+h1 {
+    margin: 0 0 8px;
+}
+
+#screen-1 p {
+    margin: 0 0 45px;
+    font-size: 1rem;
+}
+
+.box-genres, .box-propositions, .end-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.box-genres {
+    margin-bottom: 45px;
+}
+
+.genre-btn, .proposition-btn {
+    background: var(--color-card);
+    border: 1px solid var(--color-stroke-secondary);
+    border-radius: 12px;
+    padding: 30px 20px;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    color: var(--color-text-main);
+    cursor: pointer;
+}
+
+.genre-btn:hover, .genre-btn.active {
+    background: var(--color-action-light);
+    border-color: var(--color-stroke-main);
+}
+
+.genre-btn.active {
+    font-weight: 600;
+}
+
+.genre-btn:focus-visible, .proposition-btn:focus-visible, .listen-btn:focus-visible {
+    outline: 1.5px solid var(--color-accent);
+}
+
+.start-btn {
+    width: 70%;
+    display: block;
+    margin: auto;
+}
+
+.start-btn, .next-btn, .replay-btn {
+    background: var(--color-accent);
+    color: var(--color-card);
+    border: none;
+    border-radius: 10px;
+    padding: 15px 20px;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.start-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.game-information {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+#question-counter, #score-counter, .end-msg, .final-genre {
+    display: inline-block;
+    background: var(--color-action-primary);
+    color: var(--color-text-secondary);
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.box-audio {
+    background: var(--color-action-light);
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+}
+
+.listen-btn {
+    background: var(--color-card);
+    border: 1px solid var(--color-stroke-secondary);
+    border-radius: 50px;
+    padding: 10px 40px;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.proposition-btn {
+    text-align: left;
+    margin-top: 30px;
+}
+
+.proposition-btn.right {
+    background: rgb(247, 255, 247);
+    border-color: #1d8622;
+}
+
+.proposition-btn.false {
+    background: #f6f0ef;
+    border-color: #c02c2c;
+}
+
+.next-btn {
+    width: 20%;
+    display: block;
+    margin-top: 30px;
+    margin-left: auto;
+}
+
+#screen-3 .box-game {
+    text-align: center;
+}
+
+#screen-3 h2 {
+    font-size: 1.4rem;
+    color: var(--color-text-secondary);
+    margin: 15px 0 5px;
+}
+
+.final-score {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin: 10px;
+}
+
+.end-actions {
+    margin-top: 30px;
+}
+
+.explore-btn {
+    padding: 15px 20px;
+    border-radius: 10px;
+    background: var(--color-card);
+    color: var(--color-text-main);
+    border: 1px solid var(--color-stroke-secondary);
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.replay-btn {
+    text-decoration: none;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 650px) {
+  main {
+    padding: 24px 20px;
+  }
+
+  .box-game {
+    padding: 24px 18px;
+  }
+
+  .box-genres,
+  .box-propositions,
+  .end-actions {
+    grid-template-columns: 1fr;
+  }
+}
