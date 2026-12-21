@@ -1,12 +1,12 @@
-.legal-notices {
+main {
   padding: 50px 60px;
 }
 
-.legal-notices h1 {
+h1 {
   margin-bottom: 40px;
 }
 
-.legal-notices h2 {
+h2 {
   font-family: var(--font-serif);
   color: var(--color-accent);
   font-weight: 700;
@@ -15,7 +15,7 @@
   margin: 0 0 10px;
 }
 
-.legal-notices .card {
+.card {
   background: var(--color-card);
   border-radius: 6px;
   padding: 15px 20px;
@@ -24,11 +24,11 @@
   font-size: 0.9rem;
 }
 
-.legal-notices .card p {
+.card p {
   margin: 0;
 }
 
-.legal-notices .card a {
+.card a {
   display: inline-block;
   margin-top: 10px;
   color: var(--color-text-main);
@@ -36,20 +36,20 @@
 }
 
 @media (max-width: 700px) {
-  .legal-notices {
+  main {
     padding: 30px 20px;
   }
 
-  .legal-notices h1 {
+  h1 {
     font-size: 2rem;
     margin-bottom: 25px;
   }
 
-  .legal-notices h2 {
+  h2 {
     font-size: 1.4rem;
   }
 
-  .legal-notices .card {
+  .card {
     margin-bottom: 30px;
     overflow-wrap: anywhere;   
   }
