@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
         throw new Error(`Erreur : ${response.status}`);
       }
       const data = await response.json();
-      console.log("Résultats de la requete :", data.results);
+      // console.log("Résultats de la requete :", data.results);
       return data.results;
     } catch (error) {
       // console.error("Échec API :", error.message);
@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const card = document.createElement("div");
       card.className = "card-music";
       card.innerHTML = `
-        <img src="${cover}" alt="Pochette de ${music.trackName}">
+        <img src="${cover}" alt="Pochette de ${music.trackName}" loading="lazy">
         <h2>${music.trackName}</h2>
         <div class="card-info">
           <div class="card-meta">
